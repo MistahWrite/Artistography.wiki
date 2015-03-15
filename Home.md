@@ -1,1 +1,3 @@
 Welcome to the Artistography wiki!
+
+Artistography is a Wordpress plugin that allows you to organize music, pictures/images, and videos on an artist's page.  The artist page has jQuery-UI style tabs, and polls tags on posts for the artist's name and then files them into the Related Posts tab.  It utilizes soundmanager2 and displays free songs on a player on the website.  Recommended for use with Advanced AJAX Page Loader.  This is a constant work in progress, and is evolving into an incredible plugin for musicians or record labels.
